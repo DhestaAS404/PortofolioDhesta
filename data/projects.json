@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Traffic Light System based on ATmega328P using Assembly Language",
+        "year": "2024",
+        "fund": "Rp. 100.000",
+        "partner": "College Students",
+        "role": "Soldering",
+        "description": "",
+        "image": "images/project1.png",
+        "link": "https://youtu.be/v8K_NjN5cMU?si=vdiYP_1RFTySlIQW"
+    },
+    {
+        "title": "Measurement instrument with a LabVIEW-based Water Level Sensor",
+        "year": "2025",
+        "fund": "Rp. 166.000",
+        "partner": "College Students",
+        "role": "-",
+        "description": "",
+        "image": "images/project2.png",
+        "link": "-"
+    },
+    {
+        "title": "Autonomous Stair-Climbing Robot",
+        "year": "2025",
+        "fund": "-",
+        "partner": "College Students",
+        "role": "-",
+        "description": "",
+        "image": "images/project3.jpeg",
+        "link": "-"
+    }
+]

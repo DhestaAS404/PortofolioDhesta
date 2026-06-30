@@ -1,0 +1,21 @@
+{
+    "name": "Dhesta Athaya Shahada - Engineering Student of Semarang State Polytechnic",
+    "description": "Studying Electronics Engineering",
+    "profileImage": "images/profile.jpg",
+    "email": "dhesta43423306@polines.ac.id",
+    "phone": "+62 (815) 2037-1438",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/dhesta-athaya-shahada-57b147419/"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/DhestaAS404"
+        }
+    ],
+    "skills": [
+        {"name": "PLC Programming", "icon": "fas fa-heart-pulse", "level": 70},
+        {"name": "IOT Programming", "icon": "fas fa-heart-pulse", "level": 30}
+    ]
+}
